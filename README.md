@@ -25,7 +25,7 @@ I'm Rami — owner of **[trylexos.co](https://trylexos.co)**. I build software f
 
 **Quds Bank** — Appian Developer, 2021–2022. Cheque book requests and customer information updates, integrated with Oracle and SOA services.
 
-In banking, "we'll add permissions later" is not a sentence anyone gets to say. That is where the standards in LexOS come from.
+In banking, "we'll add permissions later" is not a sentence anyone gets to say. That is where the standards in TryLex come from.
 
 ## 🎓 Background
 
@@ -47,7 +47,7 @@ In banking, "we'll add permissions later" is not a sentence anyone gets to say. 
 
 ## 🧭 Now
 
-`Trylex running online for a live law office` · `Arabic-first RTL end to end`
+`TryLex running online for a live law office` · `Arabic-first RTL end to end`
 
 ## 📬 Write to me if
 
