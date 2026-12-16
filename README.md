@@ -2,22 +2,14 @@
 
 <img src="assets/header.svg" width="100%" alt="Rami Abukhader">
 
-<!-- Animated tagline — typing SVG in vermillion (#d04428), IBM Plex Sans to echo LexOS -->
+<!-- Animated tagline — typing SVG in vermillion (#d04428), IBM Plex Sans -->
 ![typing header](https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=500&size=22&pause=2500&color=D04428&center=true&vCenter=true&width=820&height=50&lines=I+build+systems+for+domains+where+being+wrong+is+expensive.)
 
 </div>
 
 ---
 
-I'm Rami — owner of **[trylexos.co](https://trylexos.co)**. I build software for work that gets audited: six years of it inside banks, and now as my own product. **Business and engineering, together.**
-
-## 🏗 What I'm building
-
-**[trylexos.co](https://trylexos.co)** — the system a law office runs on. Live, with a real practice working in it.
-
-- Clients, cases, hearings, finance, documents, receipts, reports, calendars and more.
-- Arabic-first and right-to-left, built that way rather than translated into it.
-- Everything logged, every permission enforced, so the office can prove what happened.
+I'm Rami. I build software for work that gets audited: six years of it inside banks. **Business and engineering, together.**
 
 ## 🏦 Six years of banking systems
 
@@ -25,7 +17,7 @@ I'm Rami — owner of **[trylexos.co](https://trylexos.co)**. I build software f
 
 **Quds Bank** — Appian Developer, 2021–2022. Cheque book requests and customer information updates, integrated with Oracle and SOA services.
 
-In banking, "we'll add permissions later" is not a sentence anyone gets to say. That is where the standards in TryLex come from.
+In banking, "we'll add permissions later" is not a sentence anyone gets to say. That is where my standards come from.
 
 ## 🎓 Background
 
@@ -43,11 +35,6 @@ In banking, "we'll add permissions later" is not a sentence anyone gets to say. 
 ![Appian BPM](https://img.shields.io/badge/Appian%20BPM-325e67?style=flat-square&logo=appian&logoColor=d04428)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-325e67?style=flat-square&logo=anthropic&logoColor=d04428)
 
-
-
-## 🧭 Now
-
-`TryLex running online for a live law office` · `Arabic-first RTL end to end`
 
 ## 📬 Write to me if
 
